@@ -2,19 +2,19 @@
 
 Instruments can only be found and not crafted. (But no one can stop you from creating a [Blueprint](https://github.com/WulfMarius/ModComponent/wiki/Blueprints) for it.)
 
-Currently the only instrument available is the guitar.  
+Currently available instruments are the guitar and the harmonica.  
 
 Spawn locations are configured with the [Gear-Spawner](https://github.com/WulfMarius/ModComponent/wiki/Gear-Spawns) of ModComponent, so additional or different spawn locations can be configured.    
 
-Of course, it is also possible to spawn a guitar with the console command `add guitar`.
+Of course, it is also possible to spawn a guitar with the console commands `add guitar` and `add harmonica`.
 
 
 # Playing
 
-To play the guitar you have to pick it up.  
+To play an instrument you have to pick it up.  
 The next step is to select it in your inventory and select "Equip".
 
-This will close the inventory and show the guitar in front of you.  
+This will close the inventory and show the instrument in front of you.  
 Popups will show the button assignment for the guitar ("Holster" and "Play").
 
 While playing you can press "Play" again to stop playing.
@@ -23,7 +23,7 @@ The next time you press "Play", the next song will be selected and played.
 When the song is finished, playing will stop automatically.  
 You will have to press "Play" again to play the next song.
 
-While playing you cannot move, but still look around.
+While playing you can move (albeit slower than usual) and look around, but not perform any actions.
 
 # Songs
 
@@ -39,7 +39,7 @@ Of course any music that you already own from other sources can be used as well,
 
 The mod does not try to dermine if the songs you provided actually match the instrument or if they are music at all (so technically you add an audio book to the guitar). You can use whatever you want - after all you are the only one hearing it.
 
-Just keep in mind that the playing mistakes from the corresponding skill is designed to work for the instrument and might sound "weird" for other sounds. (If your skill gets high enough those mistakes will become so rare that this won't be an issue anymore).
+Just keep in mind that the playing mistakes from the corresponding skill are designed to work for the instrument and might sound "weird" for other sounds. (If your skill gets high enough those mistakes will become so rare that this won't be an issue anymore).
 
 # Skill
 
